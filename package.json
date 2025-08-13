@@ -10,5 +10,9 @@
   },
   "dependencies": {
     "astro": "^5.12.9"
+  },
+  "devDependencies": {
+    "dprint": "^0.50.1",
+    "sass": "^1.90.0"
   }
 }
